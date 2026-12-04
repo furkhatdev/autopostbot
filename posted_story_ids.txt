@@ -252,3 +252,4 @@ tc-https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-cen
 tc-https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/
 samsung-https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app
 deepmind-https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/
+hn-50760716
