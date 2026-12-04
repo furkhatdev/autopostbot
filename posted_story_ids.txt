@@ -253,3 +253,4 @@ tc-https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-sout
 samsung-https://news.samsung.com/global/small-actions-big-impact-give-back-this-holiday-season-with-the-samsung-global-goals-app
 deepmind-https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/
 hn-50760716
+tc-https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
