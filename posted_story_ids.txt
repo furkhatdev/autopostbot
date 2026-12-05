@@ -255,3 +255,4 @@ deepmind-https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-liv
 hn-50760716
 tc-https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/
 hn-50769342
+deepmind-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
