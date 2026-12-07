@@ -258,3 +258,4 @@ hn-50769342
 deepmind-https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/
 hn-50775641
 robot-https://www.therobotreport.com/e-con-systems-launches-the-darsi-ultra-edge-ai-compute-platform/
+tc-https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
