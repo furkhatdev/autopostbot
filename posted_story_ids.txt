@@ -263,3 +263,4 @@ hn-50810899
 googleai-https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
 hn-50833479
 deepmind-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
+hn-50836838
