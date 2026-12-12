@@ -264,3 +264,4 @@ googleai-https://blog.google/products-and-platforms/products/search/nano-banana-
 hn-50833479
 deepmind-https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/
 hn-50836838
+macrumors-https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/
