@@ -272,3 +272,4 @@ deepmind-https://deepmind.google/blog/how-gemini-4-is-helping-scientists-acceler
 tc-https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
 hn-50928210
 hn-50936183
+deepmind-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
