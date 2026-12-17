@@ -273,3 +273,4 @@ tc-https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicate
 hn-50928210
 hn-50936183
 deepmind-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+hn-50940325
