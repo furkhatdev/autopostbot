@@ -276,3 +276,4 @@ deepmind-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemin
 hn-50940325
 deepmind-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
 macrumors-https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/
+tc-https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
