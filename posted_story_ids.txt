@@ -275,3 +275,4 @@ hn-50936183
 deepmind-https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 hn-50940325
 deepmind-https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/
+macrumors-https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/
