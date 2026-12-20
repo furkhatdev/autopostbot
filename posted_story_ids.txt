@@ -280,3 +280,4 @@ tc-https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
 googleai-https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
 deepmind-https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/
 deepmind-https://deepmind.google/blog/introducing-gemini-helium/
+deepmind-https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
