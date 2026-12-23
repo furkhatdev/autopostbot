@@ -283,3 +283,4 @@ deepmind-https://deepmind.google/blog/introducing-gemini-helium/
 deepmind-https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
 tc-https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
 tc-https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
+hn-51012173
