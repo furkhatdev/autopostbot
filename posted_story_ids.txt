@@ -297,3 +297,4 @@ googleai-https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in
 hn-51101111
 macrumors-https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/
 hn-51136885
+robot-https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/
